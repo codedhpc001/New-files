@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choose Subjects | Hpc JAMBTutor</title>
+    <link rel="stylesheet" href="css/subjects.css">
+</head>
+<body>
+
+    <header>
+        <h2>Hpc <span>JAMBTutor</span></h2>
+    </header>
+
+    <main class="container">
+
+        <section class="selection-card">
+
+            <h1>Select Your JAMB Subjects</h1>
+
+            <p class="description">
+                Use of English is compulsory. Select three additional subjects.
+            </p>
+
+            <div class="subject compulsory">
+                <span>Use of English</span>
+                <span class="required">Compulsory</span>
+            </div>
+
+            <h3>Choose Your Other Three Subjects</h3>
+
+            <div id="subject-list">
+
+                <label class="subject">
+                    <input type="checkbox" value="Mathematics">
+                    Mathematics
+                </label>
+
+                <label class="subject">
+                    <input type="checkbox" value="Physics">
+                    Physics
+                </label>
+
+                <label class="subject">
+                    <input type="checkbox" value="Chemistry">
+                    Chemistry
+                </label>
+
+                <label class="subject">
+                    <input type="checkbox" value="Biology">
+                    Biology
+                </label>
+
+                <label class="subject">
+                    <input type="checkbox" value="Economics">
+                    Economics
+                </label>
+
+                <label class="subject">
+                    <input type="checkbox" value="Government">
+                    Government
+                </label>
+
+                <label class="subject">
+                    <input type="checkbox" value="Literature in English">
+                    Literature in English
+                </label>
+
+                <label class="subject">
+                    <input type="checkbox" value="Commerce">
+                    Commerce
+                </label>
+
+                <label class="subject">
+                    <input type="checkbox" value="Accounting">
+                    Accounting
+                </label>
+
+            </div>
+
+            <p id="selection-count">
+                0 of 3 additional subjects selected
+            </p>
+
+            <p id="error-message"></p>
+
+            <button id="continue-btn">
+                Continue to Examination
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="js/subjects.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hpc JAMBTutor — prepare for JAMB with focused practice and progress tracking.">
+  <title>Hpc JAMBTutor | Student Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="Hpc JAMBTutor home">
+        <span class="brand-mark">H</span>
+        <span class="brand-copy"><strong>Hpc JAMBTutor</strong><small>JAMB preparation</small></span>
+      </a>
+
+      <div class="sidebar-label">MENU</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-page="dashboard"><span class="nav-icon">⌂</span> Dashboard</button>
+        <button class="nav-link" data-page="practice"><span class="nav-icon">▤</span> Practice questions</button>
+        <button class="nav-link" data-page="mock"><span class="nav-icon">◷</span> Mock examination</button>
+        <button class="nav-link" data-page="subjects"><span class="nav-icon">▦</span> My subjects</button>
+        <button class="nav-link" data-page="progress"><span class="nav-icon">▥</span> My progress</button>
+      </nav>
+
+      <div class="sidebar-label tools-label">YOUR ACCOUNT</div>
+      <nav class="main-nav" aria-label="Account navigation">
+        <button class="nav-link" data-page="premium"><span class="nav-icon">✧</span> Premium</button>
+        <button class="nav-link" data-page="settings"><span class="nav-icon">⚙</span> Settings</button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="upgrade-card">
+          <span class="upgrade-icon">✦</span>
+          <strong>Unlock more practice</strong>
+          <p>Explore premium learning tools when you're ready.</p>
+          <button class="upgrade-button" data-page="premium">Explore Premium</button>
+        </div>
+        <div class="profile-mini">
+          <div class="avatar">ST</div>
+          <div><strong>Student</strong><small>Free account</small></div>
+          <span class="profile-dots">•••</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-button menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+          <div class="breadcrumb">Workspace <span>/</span> <strong id="breadcrumbPage">Dashboard</strong></div>
+        </div>
+        <div class="topbar-actions">
+          <span class="date-label" id="todayLabel"></span>
+          <button class="icon-button theme-toggle" id="themeToggle" aria-label="Switch colour theme" title="Switch theme">☾</button>
+          <button class="notification-button" aria-label="Notifications">♧<i></i></button>
+          <div class="top-avatar">ST</div>
+        </div>
+      </header>
+
+      <div class="page-wrap">
+        <section class="page-section active" id="dashboardPage">
+          <div class="welcome-row">
+            <div>
+              <p class="eyebrow">YOUR LEARNING SPACE</p>
+              <h1>Good day, Student <span class="wave">✦</span></h1>
+              <p class="muted intro">Small, consistent practice can make a big difference. What would you like to work on today?</p>
+            </div>
+            <button class="primary-button" data-page="practice">Start practising <span>→</span></button>
+          </div>
+
+          <div class="hero-card">
+            <div class="hero-content">
+              <span class="hero-tag">YOUR JAMB PREPARATION JOURNEY</span>
+              <h2>Make every<br>study session count.</h2>
+              <p>Build confidence one question at a time with focused practice and useful feedback.</p>
+              <button class="hero-button" data-page="practice">Explore practice questions <span>→</span></button>
+            </div>
+            <div class="hero-illustration" aria-hidden="true">
+              <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+              <div class="book-stack"><div class="book book-back"></div><div class="book book-mid"></div><div class="book book-front"><span>JAMB</span><small>STUDY • PRACTISE • GROW</small></div></div>
+              <div class="sparkle sparkle-a">✦</div><div class="sparkle sparkle-b">✧</div>
+              <div class="floating-note">Keep going!</div>
+            </div>
+          </div>
+
+          <div class="section-heading">
+            <div><p class="eyebrow">AT A GLANCE</p><h2>Your learning overview</h2></div>
+            <span class="period-pill">Sample dashboard</span>
+          </div>
+          <div class="stats-grid">
+            <article class="stat-card"><div class="stat-top"><span>Questions answered</span><span class="stat-icon blue">▤</span></div><strong>0</strong><small>Start your first practice session</small></article>
+            <article class="stat-card"><div class="stat-top"><span>Practice sessions</span><span class="stat-icon gold">◷</span></div><strong>0</strong><small>Your completed sessions appear here</small></article>
+            <article class="stat-card"><div class="stat-top"><span>Average score</span><span class="stat-icon green">↗</span></div><strong>—</strong><small>Complete a practice to get a score</small></article>
+            <article class="stat-card"><div class="stat-top"><span>Study streak</span><span class="stat-icon violet">✦</span></div><strong>0 days</strong><small>Build a steady study routine</small></article>
+          </div>
+
+          <div class="content-grid">
+            <section class="panel subject-panel">
+              <div class="panel-heading"><div><p class="eyebrow">CHOOSE A SUBJECT</p><h2>Continue learning</h2></div><button class="text-button" data-page="subjects">View all subjects →</button></div>
+              <div class="subject-list">
+                <button class="subject-item" data-subject="Use of English"><span class="subject-symbol english">EN</span><span class="subject-info"><strong>Use of English</strong><small>Compulsory JAMB subject</small></span><span class="subject-arrow">→</span></button>
+                <button class="subject-item" data-subject="Mathematics"><span class="subject-symbol maths">M</span><span class="subject-info"><strong>Mathematics</strong><small>Practise calculations and concepts</small></span><span class="subject-arrow">→</span></button>
+                <button class="subject-item" data-subject="Physics"><span class="subject-symbol physics">PH</span><span class="subject-info"><strong>Physics</strong><small>Build your understanding of physics</small></span><span class="subject-arrow">→</span></button>
+                <button class="subject-item" data-subject="Chemistry"><span class="subject-symbol chemistry">CH</span><span class="subject-info"><strong>Chemistry</strong><small>Review key topics and reactions</small></span><span class="subject-arrow">→</span></button>
+              </div>
+            </section>
+            <section class="panel quick-panel">
+              <div class="panel-heading"><div><p class="eyebrow">QUICK ACCESS</p><h2>Study tools</h2></div></div>
+              <button class="quick-action" data-page="practice"><span class="quick-icon">▤</span><span><strong>Question practice</strong><small>Practise at your own pace</small></span><b>→</b></button>
+              <button class="quick-action" data-page="mock"><span class="quick-icon timer">◷</span><span><strong>CBT mock exam</strong><small>Try a timed exam simulation</small></span><b>→</b></button>
+              <button class="quick-action" data-page="progress"><span class="quick-icon chart">▥</span><span><strong>Performance</strong><small>Review your learning activity</small></span><b>→</b></button>
+              <div class="tip-box"><span>✦</span><p><strong>Study tip</strong><br>Set a small, realistic target for each study session.</p></div>
+            </section>
+          </div>
+          <p class="disclaimer">Demo interface: sample content only. Official JAMB questions, exam services and admission decisions are not provided by this prototype.</p>
+        </section>
+
+        <section class="page-section" id="practicePage">
+          <div class="page-title"><p class="eyebrow">BUILD YOUR CONFIDENCE</p><h1>Practice questions</h1><p class="muted">Choose a subject and practise sample questions at your own pace.</p></div>
+          <div class="notice-card"><span>ⓘ</span><p>This first version contains demonstration questions only. We'll connect a reviewed question bank in a later stage.</p></div>
+          <div class="practice-layout">
+            <div class="panel practice-controls">
+              <h2>Set up your practice</h2>
+              <label for="subjectSelect">Subject</label>
+              <select id="subjectSelect"><option>Use of English</option><option>Mathematics</option><option>Physics</option><option>Chemistry</option></select>
+              <label for="questionCount">Number of questions</label>
+              <select id="questionCount"><option value="5">5 questions</option><option value="10">10 questions</option></select>
+              <button class="primary-button full-button" id="beginPractice">Begin practice →</button>
+            </div>
+            <div class="panel practice-info"><span class="large-symbol">✎</span><h2>Learn at your pace</h2><p>Read each question carefully, select an answer and review the explanation after submitting.</p><ul><li>No countdown in practice mode</li><li>Instant feedback after submission</li><li>Review your answer and explanation</li></ul></div>
+          </div>
+          <div class="panel question-panel hidden" id="questionPanel">
+            <div class="question-top"><span class="eyebrow" id="questionSubject">PRACTICE</span><span id="questionCounter">Question 1 of 5</span></div>
+            <h2 id="questionText"></h2>
+            <div class="options-list" id="optionsList"></div>
+            <div class="question-feedback hidden" id="questionFeedback"></div>
+            <div class="question-footer"><button class="secondary-button" id="checkAnswer">Check answer</button><button class="primary-button hidden" id="nextQuestion">Next question →</button></div>
+          </div>
+        </section>
+
+        <section class="page-section" id="mockPage">
+          <div class="page-title"><p class="eyebrow">EXAM SIMULATION</p><h1>Mock examination</h1><p class="muted">Get familiar with a timed computer-based test format.</p></div>
+          <div class="panel empty-state"><div class="empty-icon">◷</div><h2>Your mock exam space</h2><p>The CBT exam engine will be added in Stage 2. It will include a timer, question navigation, answer review and submission.</p><button class="primary-button" data-page="practice">Try practice mode instead</button></div>
+        </section>
+
+        <section class="page-section" id="subjectsPage">
+          <div class="page-title"><p class="eyebrow">YOUR JAMB SUBJECTS</p><h1>My subjects</h1><p class="muted">Start with a subject you want to strengthen.</p></div>
+          <div class="subject-cards">
+            <button class="subject-tile" data-subject="Use of English"><span class="subject-symbol english">EN</span><strong>Use of English</strong><small>Compulsory subject</small><span>Practise →</span></button>
+            <button class="subject-tile" data-subject="Mathematics"><span class="subject-symbol maths">M</span><strong>Mathematics</strong><small>Numeracy and problem solving</small><span>Practise →</span></button>
+            <button class="subject-tile" data-subject="Physics"><span class="subject-symbol physics">PH</span><strong>Physics</strong><small>Concepts and calculations</small><span>Practise →</span></button>
+            <button class="subject-tile" data-subject="Chemistry"><span class="subject-symbol chemistry">CH</span><strong>Chemistry</strong><small>Matter and chemical processes</small><span>Practise →</span></button>
+          </div>
+        </section>
+
+        <section class="page-section" id="progressPage">
+          <div class="page-title"><p class="eyebrow">YOUR LEARNING ACTIVITY</p><h1>My progress</h1><p class="muted">Your real progress will appear here as you complete practice sessions.</p></div>
+          <div class="stats-grid">
+            <article class="stat-card"><div class="stat-top"><span>Sessions completed</span><span class="stat-icon blue">▤</span></div><strong id="progressSessions">0</strong><small>Practice sessions</small></article>
+            <article class="stat-card"><div class="stat-top"><span>Questions attempted</span><span class="stat-icon gold">?</span></div><strong id="progressQuestions">0</strong><small>Across all practice sessions</small></article>
+            <article class="stat-card"><div class="stat-top"><span>Correct answers</span><span class="stat-icon green">✓</span></div><strong id="progressCorrect">0</strong><small>Keep learning and improving</small></article>
+            <article class="stat-card"><div class="stat-top"><span>Accuracy</span><span class="stat-icon violet">↗</span></div><strong id="progressAccuracy">—</strong><small>Based on attempted questions</small></article>
+          </div>
+          <div class="panel empty-state compact-empty"><div class="empty-icon">▥</div><h2>Your progress report</h2><p>Complete a practice session to begin building your report.</p></div>
+        </section>
+
+        <section class="page-section" id="premiumPage">
+          <div class="page-title"><p class="eyebrow">GO FURTHER</p><h1>Hpc JAMBTutor Premium</h1><p class="muted">More ways to organise your preparation. Premium checkout will be added in a later stage.</p></div>
+          <div class="premium-banner"><span class="premium-star">✦</span><div><h2>Make room for focused learning.</h2><p>Explore the planned premium tools while keeping essential practice accessible.</p></div></div>
+          <div class="plan-grid">
+            <article class="plan-card"><span class="plan-label">START HERE</span><h2>Free</h2><p class="plan-price">₦0 <small>/ always</small></p><ul><li>Sample practice questions</li><li>Basic progress tracking</li><li>Core subject practice</li><li>Study tips</li></ul><span class="current-plan">Included</span></article>
+            <article class="plan-card featured-plan"><span class="plan-label">MORE LEARNING TOOLS</span><h2>Premium</h2><p class="plan-price">Coming soon</p><ul><li>Expanded reviewed question bank</li><li>Full CBT mock examinations</li><li>Detailed performance analytics</li><li>AI-powered explanations</li><li>Personal study planner</li></ul><button class="secondary-button full-button" id="premiumInfo">Notify me when available</button></article>
+          </div>
+        </section>
+
+        <section class="page-section" id="settingsPage">
+          <div class="page-title"><p class="eyebrow">PREFERENCES</p><h1>Settings</h1><p class="muted">Adjust how your learning space looks.</p></div>
+          <div class="panel settings-panel"><div><strong>Appearance</strong><p class="muted">Choose light or dark mode for the application.</p></div><div class="theme-options"><button class="secondary-button" data-theme-choice="light">☀ Light</button><button class="secondary-button" data-theme-choice="dark">☾ Dark</button></div></div>
+          <div class="panel settings-panel"><div><strong>About Hpc JAMBTutor</strong><p class="muted">A JAMB preparation project. This is an early frontend prototype and does not collect or store account credentials.</p></div><span class="version-pill">Stage 1 prototype</span></div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+</body>
+</html>

@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hpc JAMBTutor - CBT Examination</title>
+    <link rel="stylesheet" href="css/exam.css">
+</head>
+<body>
+
+    <header class="exam-header">
+        <h2>Hpc <span>JAMBTutor</span></h2>
+        <div class="timer">
+            Time Left: <span id="timer">30:00</span>
+        </div>
+    </header>
+
+    <main class="exam-container">
+
+        <section class="question-section">
+           
+<div class="exam-info">
+    <h3>JAMB Practice Examination</h3>
+    <p>Four-Subject Practice Examination</p>
+
+    <div id="subject-tabs"></div>
+</div>
+
+
+            <div class="question-box">
+                <p id="question-number">Question 1</p>
+                <h3 id="question-text">Loading question...</h3>
+
+                <div id="options-container"></div>
+            </div>
+
+            <div class="navigation">
+                <button id="previous-btn">Previous</button>
+                <button id="next-btn">Next</button>
+            </div>
+        </section>
+
+        <aside class="question-sidebar">
+            <h3>Question Palette</h3>
+            <p>Select a question number</p>
+            <div id="question-palette"></div>
+
+            <button id="submit-btn">Submit Examination</button>
+        </aside>
+
+    </main>
+
+    <script src="js/exam.js"></script>
+</body>
+</html>
