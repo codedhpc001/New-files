@@ -1,0 +1,117 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+header {
+    background: #102a43;
+    padding: 22px 6%;
+    color: white;
+}
+
+header span {
+    color: #38bdf8;
+}
+
+.container {
+    max-width: 750px;
+    margin: 45px auto;
+    padding: 20px;
+}
+
+.selection-card {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.selection-card h1 {
+    margin-bottom: 12px;
+}
+
+.description {
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.selection-card h3 {
+    margin: 25px 0 15px;
+}
+
+.subject {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    cursor: pointer;
+}
+
+.subject:has(input:checked) {
+    border-color: #0284c7;
+    background: #f0f9ff;
+}
+
+.subject input {
+    margin-right: 12px;
+    accent-color: #0284c7;
+}
+
+.subject label {
+    cursor: pointer;
+}
+
+.compulsory {
+    background: #eff6ff;
+    border-color: #0284c7;
+    font-weight: bold;
+}
+
+.required {
+    color: #0284c7;
+    font-size: 13px;
+}
+
+#selection-count {
+    margin: 20px 0;
+    color: #64748b;
+    font-weight: bold;
+}
+
+#error-message {
+    color: #dc2626;
+    margin-bottom: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: #0284c7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0369a1;
+}
+
+@media (max-width: 600px) {
+    .selection-card {
+        padding: 22px;
+    }
+}
